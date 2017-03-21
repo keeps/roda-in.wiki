@@ -2,4 +2,4 @@ This document enlists some of aspects that should be assessed before releasing a
 
 ## Checklist
 
-[ ] File names respect the file name pattern defined during export
+[x] File names respect the file name pattern defined during export
